@@ -11,3 +11,9 @@ Ruflo(ruvnet/ruflo)에서 MCP 서버 없이 혼자 돌아가는 에이전트 8�
 | 에이전트 | api-docs | OpenAPI/Swagger 문서 |
 | 스킬 | skill-builder | 새 스킬 만들기 가이드 |
 
+
+## 설치
+```
+/plugin marketplace add dacn3411-cpu/mytools
+/plugin install ruflo-picks@my-tools
+```

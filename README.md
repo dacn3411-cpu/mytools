@@ -4,7 +4,7 @@
 
 ## 설치
 ```
-/plugin marketplace add <내아이디>/my-tools
+/plugin marketplace add dacn3411-cpu/mytools
 /plugin install ruflo-picks@my-tools
 ```
 
