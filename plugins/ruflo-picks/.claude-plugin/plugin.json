@@ -1,0 +1,7 @@
+{
+  "name": "ruflo-picks",
+  "description": "Ruflo(ruvnet/ruflo)에서 MCP 서버 없이 단독으로 동작하는 에이전트와 스킬만 골라 담은 플러그인",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": ["sparc", "agents", "ruflo"]
+}

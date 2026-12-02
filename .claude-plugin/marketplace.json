@@ -1,0 +1,12 @@
+{
+  "name": "my-tools",
+  "description": "개인 플러그인 모음",
+  "owner": { "name": "me" },
+  "plugins": [
+    {
+      "name": "ruflo-picks",
+      "source": "./plugins/ruflo-picks",
+      "description": "Ruflo에서 단독으로 쓸 수 있는 에이전트·스킬만 골라 담은 묶음"
+    }
+  ]
+}
