@@ -1,0 +1,8 @@
+{
+  "name": "tide-fill",
+  "version": "0.1.0",
+  "license": "MIT",
+  "author": { "name": "me" },
+  "description": "사용량(컨텍스트·5시간·주간 한도)에 따라 화면의 맑은 바다 수위가 차오르는 앱 Code 탭 테마",
+  "types": "./types/index.d.ts"
+}

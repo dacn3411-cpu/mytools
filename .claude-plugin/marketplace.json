@@ -12,6 +12,11 @@
       "name": "craft-anything",
       "source": "./plugins/craft-anything",
       "description": "필요할 때만 Craft Anything CLI를 설치하고 MCP로 연결하는 스킬 (/craft-anything)"
+    },
+    {
+      "name": "tide-fill",
+      "source": "./plugins/tide-fill",
+      "description": "사용량(컨텍스트·5시간·주간)에 따라 물이 차는 맑은 바다 앱 테마 (/tide)"
     }
   ]
 }

@@ -33,6 +33,14 @@
 ```
 스킬이 CLI 빌드와 MCP 등록을 안내합니다. 끝나면 `claude mcp remove craft-anything`.
 
+## tide-fill — 사용량에 따라 물이 차는 바다 테마
+앱 Code 탭 배경의 바다 수위가 컨텍스트·5시간·주간 한도 중 고른 기준에 따라 올라갑니다.
+```
+/plugin install tide-fill@my-tools
+/tide week
+```
+자세한 내용은 `plugins/tide-fill/README.md`.
+
 ## ko-descriptions — ECC 슬래시 명령어·스킬 설명 한글화
 `plugins/ko-descriptions/`는 설치되는 플러그인이 아니라 도구 폴더입니다.
 ECC의 명령어 99개와 스킬 328개 설명을 한글로 바꿉니다. 새 환경에서는 ECC를 설치한 뒤 실행하세요.
