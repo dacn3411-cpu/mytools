@@ -1,0 +1,6 @@
+{
+  "name": "craft-anything",
+  "version": "0.1.0",
+  "description": "필요할 때만 Craft Anything(storytold/craft-anything) CLI를 설치하고 MCP로 연결하는 안내 스킬",
+  "license": "MIT"
+}

@@ -24,6 +24,15 @@
 3. `plugin.json`의 version 올리기
 4. `claude plugin validate .` 로 검사
 
+## craft-anything — 필요할 때만 켜는 플러그인
+환경에 자동 설치하지 않습니다. 쓰고 싶을 때만:
+```
+/plugin marketplace add dacn3411-cpu/mytools
+/plugin install craft-anything@my-tools
+/craft-anything:craft-anything
+```
+스킬이 CLI 빌드와 MCP 등록을 안내합니다. 끝나면 `claude mcp remove craft-anything`.
+
 ## ko-descriptions — ECC 슬래시 명령어·스킬 설명 한글화
 `plugins/ko-descriptions/`는 설치되는 플러그인이 아니라 도구 폴더입니다.
 ECC의 명령어 99개와 스킬 328개 설명을 한글로 바꿉니다. 새 환경에서는 ECC를 설치한 뒤 실행하세요.
