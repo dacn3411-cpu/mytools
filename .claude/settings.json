@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "my-tools": {
+      "source": {
+        "source": "github",
+        "repo": "dacn3411-cpu/mytools"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "tide-fill@my-tools": true
+  }
+}
